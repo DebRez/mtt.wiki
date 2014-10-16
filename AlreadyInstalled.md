@@ -164,6 +164,6 @@ Questions/More Info
 -----
 
 Links to more info are on the
-[MTT wiki home](https://svn.open-mpi.org/trac/mtt/wiki).
+[MTT wiki home](https://github.com/open-mpi/mtt/wiki/MTTOverview).
 
 Submit all feedback to [mailto:mtt-users@open-mpi.org mtt-users@open-mpi.org].
