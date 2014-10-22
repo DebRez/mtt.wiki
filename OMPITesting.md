@@ -4,7 +4,7 @@ Setup for Open MPI Core Members to use MTT for OMPI Testing
 The MTT is currently under active development, but is it also being used for testing of the Open MPI project.  Here are the steps that Open MPI core organizations can do to use MTT for OMPI testing:
 
  1. Apply for an MTT username/password.  This is used to submit testing results back to the central database; no results will be accepted without it.  Usernames are given out on an organizational basis; for example, typical usernames are "hlrs", "iu", "cisco", "sun", etc.  Send a mail to [the MTT users mailing list](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-users) requesting an account.
- 1. Apply for an `ompi-tests` Subversion username/password.  This is used to acccess the [ompi-tests](https://svn.open-mpi.org/svn/ompi-tests/trunk) repository.  Send your request to [the MTT users mailing list](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-users).  **NOTE:** This SVN repository is **only** open to Open MPI core developer organizations.
+ 1. Apply for an `ompi-tests` Github username/password.  This is used to acccess the [ompi-tests](https://github.com/open-mpi/ompi-tests) repository.  Send your request to [the MTT users mailing list](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-users).  **NOTE:** This Github repository is **only** open to Open MPI core developer organizations.
  1. Requirements for running MTT:
     * The MTT client is written almost entirely in Perl.  We have not taken any effort to see how old your Perl can be to run MTT.  Let us know if you have problems with older versions.
     * MTT currently only supports direct connections to the internet.  Specifically, the machines that you run MTT on must be able to download information from the web and/or perform subversion checkouts (depending on how you configure MTT) and be able to push HTTPS information back to a secure web site.  In the future, MTT will support scenarios with limited or no internet connectivity (via relaying), but that support does not yet exist.
@@ -23,7 +23,7 @@ The MTT is currently under active development, but is it also being used for tes
     * **NOTE:** tarballs are only generated *as changes occur on that branch*
     * Pick which compilers you want to test with and setup an "MPI Install" section for each.
     * Edit the configure arguments for OMPI as suitable for your environment (e.g., set the compiler that you want, configure flags for high-speed interconnects, resource managers, support libraries, etc.).
- 1. Setup to run MTT at some frequency.  The following are recommended guideliens:
+ 1. Setup to run MTT at some frequency.  The following are recommended guidelines:
     * Run via cron.  Nightly would be great, but not everyone has resources to do that.
     * Run with a dedicated user for MTT.  Because of known bugs in Open MPI, the templated INI file has a "cleanup" step after each test run that kills all ORTE daemons and deletes all session directories belonging to the user who is running the MTT tests.
     * User the "--verbose" flag to the MTT client to get some output to verify that MTT is working properly.  As we get more confidence in MTT, you can remove this flag and it should run silently (good for cron runs).  Verbose output is a good indicator of which versions have been tested, which tests pass/fail, etc.  If you run via cron and use --verbose to stdout, cron may automatically e-mail you this output (depending on your local setup).
