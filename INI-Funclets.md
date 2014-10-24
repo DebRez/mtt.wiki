@@ -71,7 +71,7 @@ Currently Running Test
  * `&test_executable()`    - Return the current executable value from a running test
  * `&test_argv()`          - Return the current argv (excluding `$argv[0]`) from a running test
  * `&test_alloc()`         - Return whether the last test run was terminated by a signal
- * ''`&test_exit_status()` - Return the exit exit_status from the last test run (Deprecated)''
+ * _`&test_exit_status()` - Return the exit exit_status from the last test run (Deprecated)_
  * `&test_wifexited()`     - Return whether the last test run terminated normally
  * `&test_wexitstatus()`   - Return the exit status from the last test run
  * `&test_wifsignaled()`   - Return whether the last test run was terminated by a signal
