@@ -1,7 +1,7 @@
 Index listing of all funclets
 =====
 
-See the [[wiki page|MTTOverview#Funclets]] for funclet examples.
+See the [[wiki page|MTTOverview#funclets]] for funclet examples.
 
 Scripting
 -----
