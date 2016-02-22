@@ -247,3 +247,8 @@ Notations:
     args - shuffle executable arguments
     all - enable all the above.
 ```
+
+per_test_timeout_global_override
+-----
+
+Value is time, it is global override for "Test run" timeout 
