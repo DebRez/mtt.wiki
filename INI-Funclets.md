@@ -70,12 +70,12 @@ Currently Running Test
  * `&test_prefix()`        - Return the current prefix value from a running test
  * `&test_executable()`    - Return the current executable value from a running test
  * `&test_argv()`          - Return the current argv (excluding `$argv[0]`) from a running test
- * `&test_mpirun args()`   - Return the current mpirun args from a running test (usually specified in a test run section, similar to `&test_argv()`).
+ * `&test_mpirun args()`   - Return the current mpirun args from a running test (usually specified in a test run section, similar to `&test_argv()`).  This funclet is usually used to augment `mpirun` arguments in an MPI Details section -- e.g., if a specific Test Run section (or subset of tests in a Test Run section) need additional arguments to `mpirun` (vs. additional `argv` to the test iself).
  * `&test_alloc()`         - Return whether the last test run was terminated by a signal
  * `&test_wifexited()`     - Return whether the last test run terminated normally
  * `&test_wexitstatus()`   - Return the exit status from the last test run
  * `&test_wifsignaled()`   - Return whether the last test run was terminated by a signal
- * `&test_wtermsig()`      - Return whether the last test run was terminated by a signal
+ * `&test_wtermsig()`      - Return signal that terminated the last test
 
  * _`&test_exit_status()` - Return the exit exit_status from the last test run (Deprecated)_
 
