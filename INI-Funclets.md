@@ -70,12 +70,14 @@ Currently Running Test
  * `&test_prefix()`        - Return the current prefix value from a running test
  * `&test_executable()`    - Return the current executable value from a running test
  * `&test_argv()`          - Return the current argv (excluding `$argv[0]`) from a running test
+ * `&test_mpirun args()`   - Return the current mpirun args from a running test (usually specified in a test run section, similar to `&test_argv()`).
  * `&test_alloc()`         - Return whether the last test run was terminated by a signal
- * _`&test_exit_status()` - Return the exit exit_status from the last test run (Deprecated)_
  * `&test_wifexited()`     - Return whether the last test run terminated normally
  * `&test_wexitstatus()`   - Return the exit status from the last test run
  * `&test_wifsignaled()`   - Return whether the last test run was terminated by a signal
  * `&test_wtermsig()`      - Return whether the last test run was terminated by a signal
+
+ * _`&test_exit_status()` - Return the exit exit_status from the last test run (Deprecated)_
 
 DoCommand
 -----
@@ -237,7 +239,7 @@ Below are MPI implementation-specific funclets.
  * `&MPI::MPICH2::find_bitness()` - Return the language bindings
  * `&MPI::MPICH2::adjust_wrapper()` - Adjust the wrapper compiler
 
-Infiniband
+InfiniBand
 -----
 
  * `&InfiniBand::check_ipoib_connectivity()` - Return 1 if IPoIB connectivity is up
