@@ -5,7 +5,7 @@ MTT is mainly an engine that drives several phases of operation.  Each phase per
 
 The phases are:
 
- 1. **MPI Get:** In this phase, an MPI implementation is obtained.  It can be downloaded from the internet (http/s, ftp, SVN checkout), or copied (local tarball or directory tree).
+ 1. **MPI Get:** In this phase, an MPI implementation is obtained.  It can be downloaded from the internet (http/s, ftp, Git clone, etc.), or copied (local tarball or directory tree).
  1. **MPI Install:** The MPI implementation is installed (source MPI distributions must be built before being installed).
  1. **Test Get:** Similar to MPI Get, this phase obtains test suites with which to test each MPI.  Test suites are likely to be in source form so that they can be compiled against each MPI installation.
  1. **Test Build:** The test suites obtained in the Test Get phase are compiled against all successfully installed MPI implementations.
