@@ -36,7 +36,7 @@ The MTT is currently under active development, but is it also being used for tes
 # Go to the right directory
 cd /path/to/my/mtt/checkout
 # Get the latest release version
-svn up
+git pull --rebase
 # Run MTT
 ./client/mtt --scratch /my/scratch/space --file /my/ini/file.ini --verbose --print-time
 ```
