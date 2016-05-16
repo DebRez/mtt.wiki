@@ -43,10 +43,10 @@ The most current sample of the INI file is in the SVN repository (source:branche
 ```
 # Lines beginning with "#" are comments
 [This is a section]
-svn_url = http://svn.open-mpi.org/svn/ompi-tests/trunk
+git_url = https://github.com/open-mpi/ompi.git
 
 [This is another section]
-svn_url = http://svn.open-mpi.org/svn/ompi/trunk
+git_url = https://github.com/open-mpi/ompi.git
 # Lines can be continued with shell-like "\" notation:
 value = this is a really \
       long line
