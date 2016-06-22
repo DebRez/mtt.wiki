@@ -17,4 +17,5 @@ To create your new environment enter:
 
 It is not necessary to include --python=, default is the system default. 
 
+###Conversion to Python 2/3 compatible code
 In order to make the conversion between code already written in Python 2.6+ to Python 2/3, or to make Python 3+ code work with Python 2/3 use the environment text file pyenv2_3.txt to setup your working environment.
