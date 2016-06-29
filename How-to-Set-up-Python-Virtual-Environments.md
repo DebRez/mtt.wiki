@@ -8,7 +8,7 @@ It probably is already there, but Django 1.8 (needed by mtt console) does not su
 
 ##### Check for Required Software
 
-MTT requires the following packages, or their equivalents for your system, to work with Python 2 or 3:
+MTT requires the following packages, or their equivalents for your system, to work with both Python 2 and 3:
 
 * libpq-dev
 * python-dev
