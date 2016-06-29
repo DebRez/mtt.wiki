@@ -27,7 +27,7 @@ Install the following packages using:  $ pip install <package>
 
 ##### Edit Your Shell Script for VirtualEnv
 
-Add the following lines to your shell script:
+Add the following lines to .bashrc or your equivalent (.bash_profile for mac os-x for example):
 
 source /usr/local/virtualenvwrapper.sh
 export WORKON_HOME=$HOME/virtualenvs
