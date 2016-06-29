@@ -1,3 +1,5 @@
+IN DEVELOPMENT - NOT READY FOR USE
+
 Python-Future is a compatibility layer between Python 2.6+ and Python 3.3+. Code written in python 2.6+ can be "futurized" to make it compatible with python 3.3+.  Code written in python 3.3+ can be "pasteurized" to make it compatible with python 2.6+. Reasons for using python-future are described here: [python-future.org/faq.html](python-future.org/faq.html).
 
 Combining python virtual environments with code produced using Python-Future will help resolve compatibility issues. 
@@ -10,10 +12,15 @@ Scripts written in Python 2 (2.6+) will need to be updated as follows:
 
     $ futurize -0 -w filename.py
 
-Scripts written in Python 3 will need to be updated like this:
+Scripts written in Python 3 will need to be updated like this:(NEED TO CONFIRM THIS)
+    $ pasteurize -0 -w filename.py
 
-    $ pasturize -0 -w filename.py
+The -w option actually does the code conversion.  If you want to see a list of changes that will be made but not actually change your file leave the -w out.  Also, a copy of the original file is saved as .bak so you can easily retrieve your files.  Whole directories can be converted with /*.py as the filename as well.
+
+Further changes may need to be done by hand.  See [Writing Python 2-3 Compatible Code](python-future.org/compatible_idioms.html) for details.
+
+
 
 ##### Test Your Code
 
-Confirm that the file was not broken by the conversion.  At the minimum set up your system to test the file using Python 2.6, 2.7, 3.3, and 3.4+.  This can be done easily using virtual environments.
+Confirm that the file was not broken by the conversion.  Need to set up a testing system.  Possibly pytest using unittests in the code that could be run before a pull.
