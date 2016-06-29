@@ -12,9 +12,9 @@ Scripts written in Python 2 (2.6+) will need to be updated as follows:
 
     $ futurize -0 -w filename.py
 
-Scripts written in Python 3 will need to be updated like this:(NEED TO CONFIRM THIS)
+Scripts written in Python 3 will need to be updated like this:
 
-    $ pasteurize -0 -w filename.py
+    $ pasteurize -w filename.py
 
 The -w option actually does the code conversion.  If you want to see a list of changes that will be made but not actually change your file leave the -w out.  Also, a copy of the original file is saved as .bak so you can easily retrieve your files.  Whole directories can be converted with /*.py as the filename as well.
 
