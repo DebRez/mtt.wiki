@@ -29,13 +29,13 @@ Install the following packages using:  $ pip install <package>
 
 Add the following lines to .bashrc or your equivalent (.bash_profile for mac os-x for example):
 
-source /usr/local/virtualenvwrapper.sh
-export WORKON_HOME=$HOME/virtualenvs
+    source /usr/local/virtualenvwrapper.sh
+    export WORKON_HOME=$HOME/virtualenvs
 
 ##### Create Your Virtual Environment for MTT
 Your specific paths may vary.
 
-    To create your new environment enter:
+To create your new environment enter:
 
     $ mkvirtualenv -r pyenv.txt --python=/usr/bin/(python of your choice) yourEnvName
 
